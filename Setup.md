@@ -33,7 +33,7 @@ Unfortunately, we can't use npm's version of cassowary and instead must build it
    1. Clone cassowary to a stable place on your computer (i.e., not `tmp`): `git clone https://github.com/slightlyoff/cassowary.js/`
    1. Add cassowary to homebrew by running the following commands:
       1. `cd <directory-of-cassowary-code>`
-      1. `sudo npm link`
+      1. `npm link`
       1. `cd <directory-of-eddie-code>`
       1. `npm link cassowary`
 
