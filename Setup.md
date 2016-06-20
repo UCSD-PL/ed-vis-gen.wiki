@@ -1,0 +1,61 @@
+Here are instructions to get the code working on your computer (based on instructions originally written by John Sarracino).
+
+EDDIE depends on node.js, a number of npm libraries, typescript, and cassowary.
+
+## Install node.js
+Install node.js, following the instructions on their [website](https://nodejs.org/en/). I recommend using your OS's package manager, either [homebrew](http://brew.sh/) on Macs or apt on linux. (Note, if you're on a Mac, you might need to install homebrew before you can use it.)
+
+[Here are the step](https://stackoverflow.com/questions/11284634/upgrade-nodejs-to-the-latest-version-on-mac-os) that I (Ben) did on a Mac that already had homebrew and node:
+```
+sudo brew update
+sudo brew upgrade node
+sudo npm install -g npm
+```
+(I'm not sure if `sudo` is necessary or if my machine is just really messed up.)
+
+## Install Typescript
+```
+sudo npm -g typescript
+```
+
+## Install Cassowary
+Unfortunately, we can't use npm's version of cassowary and instead must build it locally and tell npm to link it. 
+
+   1. Clone cassowary to a stable place on your computer (i.e., not `tmp`): `git clone https://github.com/slightlyoff/cassowary.js/`
+   1. Add cassowary to homebrew by running the following commands:
+      1. `cs <directory-of-cassowary-code>`
+      1. `sudo npm link`
+      1. `npm link cassowary`
+
+## Get the EDDIE code
+   1. Clone EDDIE to a stable place on your computer (i.e., not `tmp`): `git clone https://github.com/UCSD-PL/ed-vis-gen`
+   1. Change to the `develop` branch: 
+```
+cd ed-vis-gen
+git checkout -b develop
+```
+
+## Set up EDDIE's dependencies
+In the `ed-vis-gen` directory, run the following commands
+
+
+## Building/running:
+To build the tool, run "npm run-script build". This will run tsc, browserify,
+and several rsyncs, and will place everything in new/target/. If you open
+new/target/html/index.html with chrome, you should see EDDIE. Firefox should work
+as well, but safari is broken because they don't support ES6. I haven't tested
+IE/Edge and don't intend to unless I have to :).
+
+## Directory structure:
+Ask John about it when we meet. The directories "src/model", "src/view", 
+"src/controller", "src/static/html/", and "src/util" contain stuff worth looking
+at: of particular interest are "src/main.ts" and "src/static/html/index.html"/
+"src/static/html/style.css", as they're the most visible code. 
+
+Two things to keep in mind:
+
+1) the typescript compiler (tsc) puts the javascript translation of a typescript
+file in place e.g. after running tsc, "src/main.js" is the translation of 
+"src/main.ts".
+
+2) changes to src files aren't reflected until you run "npm run-script build".
