@@ -16,16 +16,6 @@ npm install -g npm
 ```
 sudo npm -g typescript
 ```
-
-## Install Cassowary
-Unfortunately, we can't use npm's version of cassowary and instead must build it locally and tell npm to link it. 
-
-   1. Clone cassowary to a stable place on your computer (i.e., not `tmp`): `git clone https://github.com/slightlyoff/cassowary.js/`
-   1. Add cassowary to homebrew by running the following commands:
-      1. `cs <directory-of-cassowary-code>`
-      1. `sudo npm link`
-      1. `npm link cassowary`
-
 ## Get the EDDIE code
    1. Clone EDDIE to a stable place on your computer (i.e., not `tmp`): `git clone https://github.com/UCSD-PL/ed-vis-gen`
    1. Change to the `develop` branch: 
@@ -33,6 +23,18 @@ Unfortunately, we can't use npm's version of cassowary and instead must build it
 cd ed-vis-gen
 git checkout develop
 ```
+
+## Install Cassowary
+Unfortunately, we can't use npm's version of cassowary and instead must build it locally and tell npm to link it. 
+
+   1. Clone cassowary to a stable place on your computer (i.e., not `tmp`): `git clone https://github.com/slightlyoff/cassowary.js/`
+   1. Add cassowary to homebrew by running the following commands:
+      1. `cd <directory-of-cassowary-code>`
+      1. `sudo npm link`
+      1. `cd <directory-of-eddie-code>`
+      1. `npm link cassowary`
+
+
 
 ## Set up EDDIE's dependencies
 In the `ed-vis-gen` directory, run the following command: `npm run-script initialize`
