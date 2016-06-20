@@ -1,9 +1,17 @@
 Here are instructions to get the code working on your computer (based on instructions originally written by John Sarracino).
 
-EDDIE depends on node.js, a number of npm libraries, typescript, and cassowary.
+EDDIE depends on scala, sbt, node.js, a number of npm libraries, typescript, and cassowary.
 
-## Install node.js
-Install node.js, following the instructions on their [website](https://nodejs.org/en/). I recommend using your OS's package manager, either [homebrew](http://brew.sh/) on Macs or apt on linux. (Note, if you're on a Mac, you might need to install homebrew before you can use it.)
+## Install scala/sbt/node.js
+Install scala, sbt, and node.js, following the instructions on their websites. I recommend using your OS's package manager, either [homebrew](http://brew.sh/) on Macs or apt on linux. (Note, if you're on a Mac, you might need to install homebrew before you can use it.)
+
+For a mac:
+```
+brew update
+brew install scala
+brew install sbt
+brew install node
+```
 
 [Here are the step](https://stackoverflow.com/questions/11284634/upgrade-nodejs-to-the-latest-version-on-mac-os) that I (Ben) did on a Mac that already had homebrew and node:
 ```
@@ -48,7 +56,7 @@ In the `ed-vis-gen` directory, run the following command: `npm run-script initia
 
 ## Building/running:
 To build the tool, run "npm run-script build". This will run tsc, browserify,
-and several rsyncs, and will place everything in new/target/. If you open
+and several rsyncs, and will place everything in new/target/. Also, run "sbt ~container:start" in a new terminal tab. If you open
 new/target/html/index.html with chrome, you should see EDDIE. Firefox should work
 as well, but safari is broken because they don't support ES6. I haven't tested
 IE/Edge and don't intend to unless I have to :).
