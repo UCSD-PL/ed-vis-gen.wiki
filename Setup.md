@@ -9,8 +9,11 @@ Install node.js, following the instructions on their [website](https://nodejs.or
 ```
 brew update
 brew upgrade node
+brew link --overwrite node
 npm install -g npm
 ```
+
+Note: I had to run `brew link --overwrite node` because I (think) I had a previously installed non-homebrew version of node.
 
 ## Install Typescript
 ```
