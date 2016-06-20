@@ -13,6 +13,8 @@ brew link --overwrite node
 npm install -g npm
 ```
 
+Note: I first did `chown -R $USER /usr/local` because my permissions were a bit messed up.
+
 Note: I had to run `brew link --overwrite node` because I (think) I had a previously installed non-homebrew version of node.
 
 ## Install Typescript
