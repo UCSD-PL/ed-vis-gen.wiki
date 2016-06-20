@@ -52,8 +52,6 @@ Unfortunately, we can't use npm's version of cassowary and instead must build it
 ## Set up EDDIE's dependencies
 In the `ed-vis-gen` directory, run the following command: `npm run-script initialize`
 
-**Note: I (Ben) had to also run `npm install -g browserify` before I could get the tool to build. Is this something we could add to the initialize script?**
-
 ## Building/running:
 To build the tool, run "npm run-script build". This will run tsc, browserify,
 and several rsyncs, and will place everything in new/target/. Also, run "sbt ~container:start" in a new terminal tab. If you open
