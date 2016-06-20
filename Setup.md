@@ -32,7 +32,7 @@ Unfortunately, we can't use npm's version of cassowary and instead must build it
    1. Change to the `develop` branch: 
 ```
 cd ed-vis-gen
-git checkout -b develop
+git checkout develop
 ```
 
 ## Set up EDDIE's dependencies
