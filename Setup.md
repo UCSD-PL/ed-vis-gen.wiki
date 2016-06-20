@@ -17,7 +17,7 @@ Note: I had to run `brew link --overwrite node` because I (think) I had a previo
 
 ## Install Typescript
 ```
-sudo npm -g typescript
+npm install -g typescript
 ```
 ## Get the EDDIE code
    1. Clone EDDIE to a stable place on your computer (i.e., not `tmp`): `git clone https://github.com/UCSD-PL/ed-vis-gen`
