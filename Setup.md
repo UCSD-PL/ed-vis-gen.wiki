@@ -36,7 +36,7 @@ git checkout -b develop
 ```
 
 ## Set up EDDIE's dependencies
-In the `ed-vis-gen` directory, run the following commands
+In the `ed-vis-gen` directory, run the following command: `npm run-script initialize`
 
 
 ## Building/running:
