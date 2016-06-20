@@ -7,11 +7,10 @@ Install node.js, following the instructions on their [website](https://nodejs.or
 
 [Here are the step](https://stackoverflow.com/questions/11284634/upgrade-nodejs-to-the-latest-version-on-mac-os) that I (Ben) did on a Mac that already had homebrew and node:
 ```
-sudo brew update
-sudo brew upgrade node
-sudo npm install -g npm
+brew update
+brew upgrade node
+npm install -g npm
 ```
-(I'm not sure if `sudo` is necessary or if my machine is just really messed up.)
 
 ## Install Typescript
 ```
