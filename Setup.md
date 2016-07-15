@@ -2,7 +2,7 @@ Here are instructions to get the code working on your computer (based on instruc
 
 EDDIE depends on scala, sbt, node.js, a number of npm libraries, typescript, and cassowary.
 
-## Install scala/sbt/node.js
+## Install scala/sbt/cairo/node.js
 Install scala, sbt, and node.js, following the instructions on their websites. I recommend using your OS's package manager, either [homebrew](http://brew.sh/) on Macs or apt on linux. (Note, if you're on a Mac, you might need to install homebrew before you can use it.)
 
 For a mac:
@@ -10,6 +10,7 @@ For a mac:
 brew update
 brew install scala
 brew install sbt
+brew install cairo
 brew install node
 ```
 
