@@ -10,7 +10,6 @@ For a mac:
 brew update
 brew install scala
 brew install sbt
-brew install cairo
 brew install node
 ```
 
