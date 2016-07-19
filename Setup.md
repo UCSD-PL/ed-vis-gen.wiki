@@ -44,7 +44,7 @@ Unfortunately, we can't use npm's version of cassowary and instead must build it
    1. Add cassowary to homebrew by running the following commands:
       1. `cd <directory-of-cassowary-code>`
       1. `npm link`
-      1. `cd <directory-of-eddie-code>`
+      1. `cd <directory-of-eddie-repo>/src`
       1. `npm link cassowary`
 
 
