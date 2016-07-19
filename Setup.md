@@ -52,10 +52,16 @@ Unfortunately, we can't use npm's version of cassowary and instead must build it
 ## Set up EDDIE's dependencies
 In the `ed-vis-gen` directory, run the following command: `npm run-script initialize`
 
-## Building/running:
-To build the tool, run "npm run-script build". This will run tsc, browserify,
-and several rsyncs, and will place everything in new/target/. Also, run "sbt ~container:start" in a new terminal tab. If you open
-new/target/html/index.html with chrome, you should see EDDIE. Firefox should work
+## Building
+Every time you update the code, run
+
+```npm run-script build```
+
+This will run tsc, browserify,and several rsyncs, and will place everything in new/target/. 
+
+## Running
+
+If you open `new/target/html/index.html` with chrome, you should see EDDIE. Firefox should work
 as well, but safari is broken because they don't support ES6. I haven't tested
 IE/Edge and don't intend to unless I have to :).
 
