@@ -1,15 +1,12 @@
 Here are instructions to get the code working on your computer (based on instructions originally written by John Sarracino).
 
-EDDIE depends on scala, sbt, node.js, a number of npm libraries, typescript, and cassowary.
+EDDIE depends on node.js and several npm libraries, typescript and cassowary.
 
 ## Install scala/sbt/cairo/node.js
 Install scala, sbt, and node.js, following the instructions on their websites. I recommend using your OS's package manager, either [homebrew](http://brew.sh/) on Macs or apt on linux. (Note, if you're on a Mac, you might need to install homebrew before you can use it.)
 
 For a mac:
 ```
-brew update
-brew install scala
-brew install sbt
 brew install node
 ```
 
@@ -62,11 +59,11 @@ This will run tsc, browserify,and several rsyncs, and will place everything in n
 ## Running
 
 If you open `new/target/html/index.html` with chrome, you should see EDDIE. Firefox should work
-as well, but safari is broken because they don't support ES6. I haven't tested
+as well, but Safari is broken because it doesn't support ES6. I haven't tested
 IE/Edge and don't intend to unless I have to :).
 
 ## Directory structure:
-Ask John about it when we meet. The directories "src/model", "src/view", 
+The directories "src/model", "src/view", 
 "src/controller", "src/static/html/", and "src/util" contain stuff worth looking
 at: of particular interest are "src/main.ts" and "src/static/html/index.html"/
 "src/static/html/style.css", as they're the most visible code. 
